@@ -1,16 +1,58 @@
-## Hi there 👋
 
-<!--
-**ElizavetaLY05/ElizavetaLY05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Привет! Я Елизавета Ляшик 👋
 
-Here are some ideas to get you started:
+## Системный аналитик | System Analyst
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Аналитик с опытом работы в IT-командах с 2024 года.
+
+Занимаюсь анализом требований, проектированием
+информационных систем, моделированием данных,
+анализом API и интеграций.
+
+Интересуюсь AI Engineering и применением
+ИИ-агентов в информационных системах.
+
+## 💼 Профессиональный опыт
+
+- М.Видео - QA Engineer
+- Wildberries - QA Engineer
+- NAN Agency - аналитик данных
+- НГУЭУ - секретарь кафедры прикладной информатики
+
+## 🛠 Ключевые компетенции
+
+| Направление | Навыки |
+|---|---|
+| Системный анализ | ФТ, НФТ, ТЗ, User Story, Use Case |
+| Моделирование | UML, BPMN, ERD, C4 Model |
+| API и интеграции | REST API, HTTP, JSON, Swagger, Postman |
+| Базы данных | SQL, MySQL, MS SQL Server |
+| Архитектура | Клиент-серверная, микросервисная |
+| BI-аналитика | Power BI, Yandex DataLens |
+| Инструменты | Jira, Confluence, Miro, Figma, Git |
+| AI Engineering | LLM, RAG, Prompt Engineering |
+
+## 📂 Портфолио
+
+Портфолио находится в процессе наполнения.
+
+- ИС оценки эффективности сотрудников
+- Автоматизация проверки WSJF
+- ИС контроля знаний селлеров с применением ИИ
+- Проектирование реляционной базы данных
+- Проектирование информационной системы предприятия
+
+## 🎓 Образование
+
+НГУЭУ, 2023–2027
+
+09.03.03 Прикладная информатика
+
+Профиль: Прикладная информатика и бизнес-анализ.
+
+Средний балл: 4,86/5.
+
+## 📬 Контакты
+
+- Email: Elizaveta.lyashik@gmail.com
+- Telegram: [@Lizok_Lyashik](https://t.me/Lizok_Lyashik)
